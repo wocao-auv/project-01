@@ -9,10 +9,4 @@
     </style>
 
     <style name="Theme.Project01" parent="Base.Theme.Project01" />
-
-    <!-- 带ActionBar的主题，供菜单实验（任务3）使用 -->
-    <style name="Theme.Project01.ActionBar" parent="Theme.Material3.DayNight">
-        <item name="windowActionBar">true</item>
-        <item name="windowNoTitle">false</item>
-    </style>
 </resources>

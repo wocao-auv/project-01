@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
-
-    <!-- Android 13+ 发送通知需要动态申请该权限 -->
-    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
         android:allowBackup="true"
@@ -21,37 +17,9 @@
             android:theme="@style/Theme.Project01">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
-        <!-- 任务1：ListView + SimpleAdapter -->
-        <activity
-            android:name=".ListViewActivity"
-            android:exported="false" />
-
-        <!-- 任务2：自定义布局的 AlertDialog -->
-        <activity
-            android:name=".DialogActivity"
-            android:exported="false" />
-
-        <!-- 任务3：XML定义菜单（需要ActionBar显示溢出菜单） -->
-        <activity
-            android:name=".MenuActivity"
-            android:exported="false"
-            android:label="MenuTest"
-            android:theme="@style/Theme.Project01.ActionBar" />
-
-        <!-- 任务4：ActionMode 上下文菜单 -->
-        <activity
-            android:name=".ActionModeActivity"
-            android:exported="false" />
-
-        <!-- 任务5：RecyclerView 列表 -->
-        <activity
-            android:name=".RecyclerViewActivity"
-            android:exported="false" />
 
     </application>
 
