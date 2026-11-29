@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#202124"
+    android:fitsSystemWindows="true"
+    android:stretchColumns="0">
+
+    <TableRow android:background="#666666">
+        <TextView
+            android:layout_span="2"
+            android:padding="12dp"
+            android:text="@string/table_title"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:padding="12dp"
+            android:text="@string/open"
+            android:textColor="#FFFFFF" />
+        <TextView
+            android:padding="12dp"
+            android:text="@string/ctrl_o"
+            android:textColor="#DDDDDD" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:padding="12dp"
+            android:text="@string/save"
+            android:textColor="#FFFFFF" />
+        <TextView
+            android:padding="12dp"
+            android:text="@string/ctrl_s"
+            android:textColor="#DDDDDD" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:padding="12dp"
+            android:text="@string/save_as"
+            android:textColor="#FFFFFF" />
+        <TextView
+            android:padding="12dp"
+            android:text="@string/ctrl_shift_s"
+            android:textColor="#DDDDDD" />
+    </TableRow>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#777777" />
+
+    <TableRow>
+        <TextView
+            android:layout_span="2"
+            android:padding="12dp"
+            android:text="@string/import_item"
+            android:textColor="#FFFFFF" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:padding="12dp"
+            android:text="@string/export_item"
+            android:textColor="#FFFFFF" />
+        <TextView
+            android:padding="12dp"
+            android:text="@string/ctrl_e"
+            android:textColor="#DDDDDD" />
+    </TableRow>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#777777" />
+
+    <TableRow>
+        <TextView
+            android:layout_span="2"
+            android:padding="12dp"
+            android:text="@string/quit"
+            android:textColor="#FFFFFF" />
+    </TableRow>
+
+</TableLayout>

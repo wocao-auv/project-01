@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button style="@style/GridCell" android:text="One,One" />
+        <Button style="@style/GridCell" android:text="One,Two" />
+        <Button style="@style/GridCell" android:text="One,Three" />
+        <Button style="@style/GridCell" android:text="One,Four" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button style="@style/GridCell" android:text="Two,One" />
+        <Button style="@style/GridCell" android:text="Two,Two" />
+        <Button style="@style/GridCell" android:text="Two,Three" />
+        <Button style="@style/GridCell" android:text="Two,Four" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button style="@style/GridCell" android:text="Three,One" />
+        <Button style="@style/GridCell" android:text="Three,Two" />
+        <Button style="@style/GridCell" android:text="Three,Three" />
+        <Button style="@style/GridCell" android:text="Three,Four" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button style="@style/GridCell" android:text="Four,One" />
+        <Button style="@style/GridCell" android:text="Four,Two" />
+        <Button style="@style/GridCell" android:text="Four,Three" />
+        <Button style="@style/GridCell" android:text="Four,Four" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:id="@+id/tab_stations"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="8dp"
+        app:layout_constraintEnd_toStartOf="@id/tab_flights"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:contentDescription="@string/space_stations"
+            android:src="@drawable/space_station_icon" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/space_stations"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/tab_flights"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="8dp"
+        app:layout_constraintEnd_toStartOf="@id/tab_rovers"
+        app:layout_constraintStart_toEndOf="@id/tab_stations"
+        app:layout_constraintTop_toTopOf="@id/tab_stations">
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:contentDescription="@string/flights"
+            android:src="@drawable/rocket_icon" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/flights"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/tab_rovers"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tab_flights"
+        app:layout_constraintTop_toTopOf="@id/tab_stations">
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:contentDescription="@string/rovers"
+            android:src="@drawable/rover_icon" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/rovers"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/tab_divider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#999999"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tab_stations" />
+
+    <Button
+        android:id="@+id/btn_dca"
+        android:layout_width="120dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#1B5E20"
+        android:text="@string/dca"
+        android:textColor="#FFFFFF"
+        app:layout_constraintEnd_toStartOf="@id/iv_double_arrows"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tab_divider" />
+
+    <ImageView
+        android:id="@+id/iv_double_arrows"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="#FFFFFF"
+        android:contentDescription="@string/double_arrows_desc"
+        android:src="@drawable/double_arrows"
+        app:layout_constraintBottom_toBottomOf="@id/btn_dca"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btn_dca" />
+
+    <Button
+        android:id="@+id/btn_mars"
+        android:layout_width="120dp"
+        android:layout_height="64dp"
+        android:layout_marginEnd="24dp"
+        android:backgroundTint="#1B5E20"
+        android:text="@string/mars"
+        android:textColor="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="@id/btn_dca"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iv_double_arrows"
+        app:layout_constraintTop_toTopOf="@id/btn_dca" />
+
+    <Switch
+        android:id="@+id/switch_one_way"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="#C85A17"
+        android:checked="true"
+        android:padding="8dp"
+        android:text="@string/one_way"
+        android:textColor="#FFFFFF"
+        android:thumbTint="#FFFFFF"
+        android:trackTint="#C85A17"
+        app:layout_constraintStart_toStartOf="@id/btn_dca"
+        app:layout_constraintTop_toBottomOf="@id/btn_dca" />
+
+    <Button
+        android:id="@+id/btn_traveller"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#C85A17"
+        android:text="@string/one_traveller"
+        android:textColor="#FFFFFF"
+        app:layout_constraintStart_toStartOf="@id/switch_one_way"
+        app:layout_constraintTop_toBottomOf="@id/switch_one_way" />
+
+    <ImageView
+        android:id="@+id/iv_galaxy"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="@string/galaxy_desc"
+        android:scaleType="fitXY"
+        android:src="@drawable/galaxy"
+        app:layout_constraintBottom_toTopOf="@id/btn_depart"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/iv_rocket"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="8dp"
+        android:contentDescription="@string/flights"
+        android:src="@drawable/rocket_icon"
+        app:layout_constraintBottom_toBottomOf="@id/iv_galaxy"
+        app:layout_constraintEnd_toStartOf="@id/iv_galaxy"
+        app:layout_constraintTop_toTopOf="@id/iv_galaxy" />
+
+    <Button
+        android:id="@+id/btn_depart"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:backgroundTint="#1B5E20"
+        android:text="@string/depart"
+        android:textColor="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

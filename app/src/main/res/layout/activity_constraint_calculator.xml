@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tv_input"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/input"
+        android:textColor="#777777"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_value"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="8dp"
+        android:background="#C7C7A6"
+        android:gravity="end|center_vertical"
+        android:padding="12dp"
+        android:text="@string/initial_value"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_input" />
+
+    <Button
+        android:id="@+id/btn_7"
+        style="@style/CalcButton"
+        android:text="7"
+        app:layout_constraintEnd_toStartOf="@id/btn_8"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_value" />
+
+    <Button
+        android:id="@+id/btn_8"
+        style="@style/CalcButton"
+        android:text="8"
+        app:layout_constraintEnd_toStartOf="@id/btn_9"
+        app:layout_constraintStart_toEndOf="@id/btn_7"
+        app:layout_constraintTop_toTopOf="@id/btn_7" />
+
+    <Button
+        android:id="@+id/btn_9"
+        style="@style/CalcButton"
+        android:text="9"
+        app:layout_constraintEnd_toStartOf="@id/btn_plus"
+        app:layout_constraintStart_toEndOf="@id/btn_8"
+        app:layout_constraintTop_toTopOf="@id/btn_7" />
+
+    <Button
+        android:id="@+id/btn_plus"
+        style="@style/CalcButton"
+        android:text="+"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btn_9"
+        app:layout_constraintTop_toTopOf="@id/btn_7" />
+
+    <Button
+        android:id="@+id/btn_4"
+        style="@style/CalcButton"
+        android:text="4"
+        app:layout_constraintEnd_toStartOf="@id/btn_5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_7" />
+
+    <Button
+        android:id="@+id/btn_5"
+        style="@style/CalcButton"
+        android:text="5"
+        app:layout_constraintEnd_toStartOf="@id/btn_6"
+        app:layout_constraintStart_toEndOf="@id/btn_4"
+        app:layout_constraintTop_toTopOf="@id/btn_4" />
+
+    <Button
+        android:id="@+id/btn_6"
+        style="@style/CalcButton"
+        android:text="6"
+        app:layout_constraintEnd_toStartOf="@id/btn_multiply"
+        app:layout_constraintStart_toEndOf="@id/btn_5"
+        app:layout_constraintTop_toTopOf="@id/btn_4" />
+
+    <Button
+        android:id="@+id/btn_multiply"
+        style="@style/CalcButton"
+        android:text="×"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btn_6"
+        app:layout_constraintTop_toTopOf="@id/btn_4" />
+
+    <Button
+        android:id="@+id/btn_1"
+        style="@style/CalcButton"
+        android:text="1"
+        app:layout_constraintEnd_toStartOf="@id/btn_2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_4" />
+
+    <Button
+        android:id="@+id/btn_2"
+        style="@style/CalcButton"
+        android:text="2"
+        app:layout_constraintEnd_toStartOf="@id/btn_3"
+        app:layout_constraintStart_toEndOf="@id/btn_1"
+        app:layout_constraintTop_toTopOf="@id/btn_1" />
+
+    <Button
+        android:id="@+id/btn_3"
+        style="@style/CalcButton"
+        android:text="3"
+        app:layout_constraintEnd_toStartOf="@id/btn_minus"
+        app:layout_constraintStart_toEndOf="@id/btn_2"
+        app:layout_constraintTop_toTopOf="@id/btn_1" />
+
+    <Button
+        android:id="@+id/btn_minus"
+        style="@style/CalcButton"
+        android:text="−"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btn_3"
+        app:layout_constraintTop_toTopOf="@id/btn_1" />
+
+    <Button
+        android:id="@+id/btn_dot"
+        style="@style/CalcButton"
+        android:text="."
+        app:layout_constraintEnd_toStartOf="@id/btn_0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_1" />
+
+    <Button
+        android:id="@+id/btn_0"
+        style="@style/CalcButton"
+        android:text="0"
+        app:layout_constraintEnd_toStartOf="@id/btn_equals"
+        app:layout_constraintStart_toEndOf="@id/btn_dot"
+        app:layout_constraintTop_toTopOf="@id/btn_dot" />
+
+    <Button
+        android:id="@+id/btn_equals"
+        style="@style/CalcButton"
+        android:text="="
+        app:layout_constraintEnd_toStartOf="@id/btn_divide"
+        app:layout_constraintStart_toEndOf="@id/btn_0"
+        app:layout_constraintTop_toTopOf="@id/btn_dot" />
+
+    <Button
+        android:id="@+id/btn_divide"
+        style="@style/CalcButton"
+        android:text="÷"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btn_equals"
+        app:layout_constraintTop_toTopOf="@id/btn_dot" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

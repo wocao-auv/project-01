@@ -21,6 +21,12 @@
             </intent-filter>
         </activity>
 
+        <activity android:name=".LinearLayoutActivity" android:exported="false" />
+        <activity android:name=".TableLayoutActivity" android:exported="false" />
+        <activity android:name=".ConstraintCalculatorActivity" android:exported="false" />
+        <activity android:name=".ConstraintSpaceActivity" android:exported="false" />
+        <activity android:name=".ComposeTaskActivity" android:exported="false" />
+
     </application>
 
 </manifest>
